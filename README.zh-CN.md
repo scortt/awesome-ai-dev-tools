@@ -88,6 +88,7 @@
 - [GStack](https://github.com/garrytan/gstack) - Claude Code 配置集，提供设计、工程管理、发布、文档和 QA 等角色工具。`TypeScript` `MIT`
 - [Remodex](https://github.com/Emanuele-web04/remodex) - 用于从 macOS 远程控制 Codex 会话的客户端。`Swift` `Apache-2.0`
 - [Happy](https://github.com/slopus/happy) - Codex 和 Claude Code 的移动端与 Web 客户端，支持实时语音和加密会话。`TypeScript` `MIT`
+- [ProPR](https://github.com/integry/propr) - 为每项任务分配独立的 Docker 容器和 Git 工作树来并行运行编程智能体，并将带标签的 GitHub 议题转成可审查的拉取请求。`TypeScript` `Apache-2.0`
 
 ## 智能体运行时与框架
 
