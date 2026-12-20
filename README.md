@@ -110,6 +110,7 @@ Preferred entry format:
 - [FastMCP](https://github.com/jlowin/fastmcp) - Python framework for building MCP servers quickly. `Python` `Apache-2.0`
 - [Unity MCP](https://github.com/CoplayDev/unity-mcp) - MCP bridge that lets AI assistants inspect assets, control scenes, edit scripts, and automate Unity Editor work. `C#` `MIT`
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server for exposing market screening, technical indicators, and chart context to AI assistants. `Python` `MIT`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Codebase Search And Indexing
 
