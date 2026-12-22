@@ -183,6 +183,7 @@ Preferred entry format:
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Efficient local inference for LLMs across CPUs and GPUs. `C++` `MIT`
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM serving engine for production and research use. `Python` `Apache-2.0`
 - [LiteLLM](https://github.com/BerriAI/litellm) - Unified API gateway and SDK for calling many model providers. `Python` `MIT`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. `Go` `MIT`
 - [MLX](https://github.com/ml-explore/mlx) - Array framework for running and experimenting with machine learning workloads on Apple silicon. `C++` `MIT`
 - [llm.c](https://github.com/karpathy/llm.c) - Small C and CUDA implementation of LLM training for understanding and modifying model internals. `Cuda` `MIT`
 - [llama2.c](https://github.com/karpathy/llama2.c) - Minimal C implementation of Llama 2 inference useful for studying portable local model runtimes. `C` `MIT`

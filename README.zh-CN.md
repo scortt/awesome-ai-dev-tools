@@ -182,6 +182,7 @@
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - 面向 CPU 和 GPU 的高效本地 LLM 推理。`C++` `MIT`
 - [vLLM](https://github.com/vllm-project/vllm) - 面向生产和研究的高吞吐 LLM serving engine。`Python` `Apache-2.0`
 - [LiteLLM](https://github.com/BerriAI/litellm) - 统一 API gateway 和 SDK，用于调用多种模型提供商。`Python` `MIT`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关，支持 OpenAI 与 Anthropic 兼容、密钥池故障转移、限流和预付用量计费。`Go` `MIT`
 - [MLX](https://github.com/ml-explore/mlx) - 面向 Apple silicon 的数组框架，用于运行和实验机器学习工作负载。`C++` `MIT`
 - [llm.c](https://github.com/karpathy/llm.c) - 小型 C/CUDA LLM 训练实现，用于理解和修改模型内部机制。`Cuda` `MIT`
 - [llama2.c](https://github.com/karpathy/llama2.c) - 极简 C 版 Llama 2 推理实现，适合研究可移植本地模型运行时。`C` `MIT`
