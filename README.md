@@ -130,6 +130,7 @@ Preferred entry format:
 - [VizTracer](https://github.com/gaogaotiantian/viztracer) - Python tracing and profiling tool that records execution and renders interactive traces. `Python` `Apache-2.0`
 - [kitty](https://github.com/kovidgoyal/kitty) - Fast, scriptable, GPU-based terminal emulator for local development workflows. `Python` `GPL-3.0`
 - [OpenAI Proxy](https://github.com/egoist/openai-proxy) - Edge proxy for routing OpenAI API calls through Cloudflare Workers or Vercel Edge. `TypeScript` `License: see repository`
+- [vars](https://github.com/helpvarsai-alt/vars) - Local safety guard for AI coding agents: snapshots the working tree, enforces a spend or time cap, restores files with undo, and scrubs secrets from logs. `Rust` `MIT`
 
 ## Review And Change-Inspection UI
 
